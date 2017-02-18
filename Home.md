@@ -9,7 +9,7 @@ Ce Wiki est destiné aux étudiants de l'Université Polytechnique de Bucharest 
 * [[Micro Projets]]
 
 ## Definition Of Done (**DOD**)
-Les devoirs vont être prises en compte seulement si vous remplisez toutes les conditions suivantes:  
+Les devoirs vont être prisès en compte seulement si vous remplissez toutes les conditions suivantes:  
 :white_check_mark: Le code est sur github  
 :white_check_mark: Le code corresponds aux **Issues**  
 :white_check_mark: Le fichier **Readme.MD** est present dans votre repertoire sur github  
