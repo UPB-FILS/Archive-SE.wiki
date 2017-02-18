@@ -1,0 +1,28 @@
+_Bienvenue sur le site Wiki de TD de Systèmes d'Eploitation!_
+
+## Introduction
+Ce Wiki est destiné aux étudiants de l'Université Polytechnique de Bucharest la Faculte d'Inginerie en Langues Etrangers filière francophone, deuxième année, spécialisation Informatique et Electronique. Ici vous allez retrouver le matèiel pour les TDs.
+
+* [[Liens vers divers sites]]
+* [[Systèmes d'Exploitation et Virtualisation]]
+* [[Livres]]
+* [[Micro Projets]]
+
+## Definition Of Done (**DOD**)
+Les devoirs vont être prises en compte seulement si vous remplisez toutes les conditions suivantes:  
+:white_check_mark: Le code est sur github  
+:white_check_mark: Le code corresponds aux **Issues**  
+:white_check_mark: Le fichier **Readme.MD** est present dans votre repertoire sur github  
+:white_check_mark: Le **Wiki** est completé (la documentation)  
+:white_check_mark: **Le code peut-être testé sur codeenv**
+
+Attention - travaillez en équipe! Minimum 2 étudiants et maximum 5 étudiants par équipe.
+
+
+
+
+
+
+
+
+
