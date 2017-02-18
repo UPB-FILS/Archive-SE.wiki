@@ -18,6 +18,13 @@ Les devoirs vont être prisès en compte seulement si vous remplissez toutes les
 
 Attention - travaillez en équipe! Minimum 2 étudiants et maximum 5 étudiants par équipe.
 
+## Les devoirs, mini projet - où, comment, jusqu’à quand
+Sur github, si vous avez déjà un compte vous communiquez le nom d’utilisateur a votre représentant sinon, vous allez créer un compte et communiquez le nom d’utilisateur a votre représentant.  
+Utilisation de GitHub est simple et directe: [voir ici](https://help.github.com/categories/setup/), [la](https://help.github.com) et [la](https://desktop.github.com).
+
+Les devoirs sont réalisées en équipe. Les solutions sont chargés sur github jusqu’au prochain TD - sinon pas des points. Attention - il faut bien travailler depuis le début avec assiduité.
+
+
 
 
 
