@@ -3,10 +3,10 @@ _Bienvenue sur le site Wiki de TD de Systèmes d'Eploitation!_
 ## Introduction
 Ce Wiki est destiné aux étudiants de l'Université Polytechnique de Bucharest la Faculte d'Inginerie en Langues Etrangers filière francophone, deuxième année, spécialisation Informatique et Electronique. Ici vous allez retrouver le matèiel pour les TDs.
 
-* [[Liens vers divers sites]]
+* [[Micro Projets]]
 * [[Systèmes d'Exploitation et Virtualisation]]
 * [[Livres]]
-* [[Micro Projets]]
+* [[Liens vers divers sites]]
 
 ## Definition Of Done (**DOD**)
 Les devoirs vont être prisès en compte seulement si vous remplissez toutes les conditions suivantes:  
