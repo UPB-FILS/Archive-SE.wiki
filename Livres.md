@@ -1,3 +1,14 @@
+Livres en Francais
+====
+
+http://python.developpez.com/livres/ :+1:
+
+http://inforef.be/swi/download/apprendre_python3_5.pdf
+
+https://user.oc-static.com/ftp/livre/python/apprenez_a_programmer_en_python.pdf
+
+http://heights-book.blogspot.ro/2015/10/apprenez-a-programmer-en-python.html
+
 Livres a etudier - en Anglais
 ====
 
@@ -19,17 +30,6 @@ http://www.greenteapress.com/thinkos/thinkos.pdf
 
 https://gustavus.edu/mcs/max/os-book/osm-rev1.2.1.pdf
 
-
-Livres en Francais
-====
-
-http://python.developpez.com/livres/ :+1:
-
-http://inforef.be/swi/download/apprendre_python3_5.pdf
-
-https://user.oc-static.com/ftp/livre/python/apprenez_a_programmer_en_python.pdf
-
-http://heights-book.blogspot.ro/2015/10/apprenez-a-programmer-en-python.html
 
 Design Patterns
 ====
