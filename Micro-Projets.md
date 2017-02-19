@@ -19,4 +19,4 @@
 | 13* | 4 | Paxos - simulation avec processus en rèseaux | [Article 1](https://fr.wikipedia.org/wiki/Paxos_(informatique)), [Article 2] (http://the-paper-trail.org/blog/consensus-protocols-paxos/), [Article 3](http://research.microsoft.com/en-us/um/people/lamport/pubs/paxos-simple.pdf), [Article 4](http://www.cs.yale.edu/homes/aspnes/pinewiki/Paxos.html) |
 
 
-<kbd>*Les mini projets 11,12 et 13 peuvent devenir Projets a part entière.</kbd>
+<kbd>*Les micro projets 11,12 et 13 peuvent devenir Projets a part entière.</kbd>
