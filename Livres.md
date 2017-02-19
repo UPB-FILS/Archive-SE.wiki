@@ -9,7 +9,7 @@ https://user.oc-static.com/ftp/livre/python/apprenez_a_programmer_en_python.pdf
 
 http://heights-book.blogspot.ro/2015/10/apprenez-a-programmer-en-python.html
 
-Livres a etudier - en Anglais
+Livres en Anglais
 ====
 
 http://stst.elia.pub.ro/news/SO/Modern%20Operating%20System%20-%20Tanenbaum.pdf
