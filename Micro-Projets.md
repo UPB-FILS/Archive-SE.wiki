@@ -2,7 +2,7 @@
 
 **Minimum 2 étudiants par équipe!**
 
-| No. | No. maximum<br/>d'étudiants<br/>par équipe | Titre de Micro Projet | Liens a étudier |
+| No. | No. max<br/>par<br/>équipe | Titre de Micro Projet | Liens a étudier |
 |:---:|:------------------------------------:|---------------------|-----------------|
 | 1  | 2 | Sudoku 3X3, 4X4 - génération et solution avec des fils d'éxecution | [https://fr.wikipedia.org/wiki/Sudoku], [https://github.com/adafruit/Python-Thermal-Printer/blob/master/sudoku-txt.py] |
 | 2  | 2 | Le jeux Misère en ligne avec plusieurs joueurs | [https://youtu.be/h09XU8t8eUM] |
