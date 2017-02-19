@@ -1,12 +1,16 @@
 
-### Python Videos
-* https://youtu.be/swGl-iPmYic?list=PL2424DE4A473AE40E et la canal: https://www.youtube.com/user/Pythonneries/videos
-* https://youtu.be/cpPG0bKHYKc
+### Python Vidèos
+* https://youtu.be/swGl-iPmYic?list=PL2424DE4A473AE40E et la canal: https://www.youtube.com/user/Pythonneries/videos 🇫🇷 
+* https://youtu.be/_PWVpTbUhiA 🇫🇷 
+* https://youtu.be/cpPG0bKHYKc  
 * https://youtu.be/41qgdwd3zAg?list=PLS1QulWo1RIaJECMeUT4LFwJ-ghgoSH6n
 * https://youtu.be/D48iCw3WWpI?list=PL82YdDfxhWsDJTq5f0Ae7M7yGcA26wevJ
 * https://youtu.be/HBxCHonP6Ro?list=PL6gx4Cwl9DGAcbMi1sH6oAMk4JHw91mC_
 
 ### Python sites
+* https://python.developpez.com/cours/?page=DocGeneral 🇫🇷 
+* http://apprendre-python.com/page-cours-python-debutant-documentation 🇫🇷 
+* https://fr.tuto.com/python/gratuit-python-les-bases-pour-debutant-python,46272.html 🇫🇷 
 * https://docs.python.org/2/tutorial/ et https://docs.python.org/3.6/tutorial/
 * https://www.python.org/about/gettingstarted/
 * https://wiki.python.org/moin/BeginnersGuide/Programmers
@@ -35,7 +39,6 @@
 
 
 ### Python WX
-
 * [http://wxpython.org/maillist.php](http://wxpython.org/maillist.php)
 * [http://www.wxpython.org/download.php#binaries](http://www.wxpython.org/download.php#binaries)
 * [L’encoding en Python, une bonne fois pour toute | Sam & Max](http://sametmax.com/lencoding-en-python-une-bonne-fois-pour-toute/)
