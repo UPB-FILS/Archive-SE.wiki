@@ -185,6 +185,3 @@
         <li>isDirty </li>
         <li>Lazy Retrieval </li>
     </ol>
-
-<hr width="66%" />
-<p><kbd>No copyright for this document.</kbd></p>
