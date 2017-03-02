@@ -5,7 +5,7 @@
 | No. | No. max<br/>par<br/>équipe | Titre de Micro Projet | Liens a étudier |
 |:---:|:------------------------------------:|---------------------|-----------------|
 | 1  | 2 | Sudoku 3X3, 4X4 - génération et solution avec des fils d'éxecution | [https://fr.wikipedia.org/wiki/Sudoku], [https://github.com/adafruit/Python-Thermal-Printer/blob/master/sudoku-txt.py] |
-| 2  | 2 | Le jeux Misère en ligne avec plusieurs joueurs | [https://youtu.be/h09XU8t8eUM] |
+| 2  | 2 | Le jeux Misère en ligne avec plusieurs joueurs | [https://youtu.be/h09XU8t8eUM] 🎥 🇬🇧  |
 | 3  | 2 | Le jeux du Moulin en ligne avec plusieurs joueurs | [https://fr.wikipedia.org/wiki/Jeu_du_moulin] |
 | 4  | 2 | Le jeux de Nim en ligne avec plusieurs jouerus | [https://fr.wikipedia.org/wiki/Jeux_de_Nim] |
 | 5  | 2 | Le jeux de Bridge en ligne avec plusieur joueurs | [https://fr.wikipedia.org/wiki/Bridge] |
