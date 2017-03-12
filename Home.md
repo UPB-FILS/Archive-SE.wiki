@@ -4,7 +4,7 @@ _Bienvenue sur le site Wiki de TD de Systèmes d'Exploitation!_
 Ce Wiki est destiné aux étudiants de l'Université Polytechnique de Bucarest, la Faculté d'Ingénierie en Langues Étrangères (FILE) filière francophone, deuxième année, spécialisation Informatique et Électronique. Ici vous allez retrouver le matériel à étudier.
 
 * [:zap: **Les Projets** ⚡️ ](https://github.com/UPB-FILS/SE/blob/master/Projets-2017v2.PDF)
-* [[Micro Projets]]
+* [[Micro Travaux]]
 * [[Design Patterns]] - contenu en Anglais
 * [[Systèmes d'Exploitation et Virtualisation]]
 * [[Livres]]
