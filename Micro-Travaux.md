@@ -1,8 +1,8 @@
-# Sujets Micro Projets
+# Sujets Micro ~~Projets~~ Travaux
 
 **Minimum 2 étudiants par équipe!**
 
-| No. | No. max<br/>par<br/>équipe | Titre de Micro Projet | Liens a étudier |
+| No. | No. max<br/>par<br/>équipe | Titre de Micro Travaux | Liens a étudier |
 |:---:|:------------------------------------:|---------------------|-----------------|
 | 1  | 2 | Sudoku 3X3, 4X4 - génération et solution avec des fils d'éxecution | [https://fr.wikipedia.org/wiki/Sudoku], [https://github.com/adafruit/Python-Thermal-Printer/blob/master/sudoku-txt.py] |
 | 2  | 2 | Le jeux Misère en ligne avec plusieurs joueurs | [https://youtu.be/h09XU8t8eUM] 🎥 🇬🇧  |
@@ -20,9 +20,9 @@
 | 14* | 4 | ESP8266 Micropython - Point d'Acces WiFi en mode pont | [Micropython](https://micropython.org/), [Micropython - ESP8266](https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html), [ESP8266](https://github.com/micropython/micropython/tree/master/esp8266) |
 | 15* | 4 | ESP8266 Micropython - Gestion des mise à jour a distance | [Didacticiel ESP8266](https://docs.micropython.org/en/v1.8.6/esp8266/esp8266/tutorial/index.html) 🇬🇧  |
 
-<kbd>*Les micro projets 11,12, 13, 14 et 15 peuvent devenir Projets à part entière.</kbd>
+<kbd>*Les micro travaux 11,12, 13, 14 et 15 peuvent devenir <b>Projets</b> à part entière.</kbd>
 
-## Description du micro projet 14:
+## Description du micro travaux -> projet 14:
 Utilisez le matériel mis à votre disposition (ESP8266-01 avec l'adaptateur USB-Série) et la version micropython installé sur le dispositif.  
 Vous devez concevoir, développer et implémenter la solution suivante:
 * une **application serveur** sur le dispositif ESP8266 permettant la connection d'un autre ordinateur, appelé client, via WiFi. Le dispositif est connecté à un ordinateur qui as une connection Internet avec fil ou sans fil, l'ordinateur hôte.
@@ -36,7 +36,7 @@ La démonstration de votre projet doit comprendre:
 4. Lancement de l'application client léger sur l'ordinateur client  
 5. Chargement de cette page et navigation sur votre compte de github.  
 
-## Description du micro projet 15:
+## Description du micro travaux -> projet 15:
 Utilisez le matériel mis à votre disposition (ESP8266-01 avec l'adaptateur USB-Série) et la version micropython installé sur le dispositif.  
 Vous devez concevoir, développer et implémenter la solution suivante:
 * une **application serveur** sur le dispositif ESP8266 qui permets la connection des application client via WiFi et le transfert de fichiers (texte) pour la mise à jour. Le but est la simulation d'une opération de type [DFU](https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade)-[OTA](https://fr.wikipedia.org/wiki/Over-the-air_programming). Le serveur accepte de connections client via Wifi, peut recevoir des fichier texte et réponds avec erreur ou succès. En cas de succès renvoi la dimension de fichier reçu, en octets, aussi.
