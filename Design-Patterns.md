@@ -185,3 +185,7 @@
         <li>isDirty </li>
         <li>Lazy Retrieval </li>
     </ol>
+- **Enterprise Design Patterns**
+  <ol>
+    <li>[EEIP](https://www.enterpriseintegrationpatterns.com/)</li>
+  </ol>
