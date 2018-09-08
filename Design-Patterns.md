@@ -188,8 +188,8 @@
 - **Enterprise Design Patterns**
   <ol>
     <li><a href="https://www.enterpriseintegrationpatterns.com/">EEIP</a></li>
-<li><a href="http://soapatterns.org/">SOA</a></li>
-<li><a href="https://www.eventhelix.com/RealtimeMantra/Patterns/#.W5Q3uJP7TBI">RT DP</a></li>
-<li><a href="https://www.martinfowler.com/articles/enterprisePatterns.html">MF List</a></li>
-<li><a href="http://pubs.opengroup.org/architecture/togaf8-doc/arch/chap28.html">TOGAF</a></li>
+    <li><a href="http://soapatterns.org/">SOA</a></li>
+    <li><a href="https://www.eventhelix.com/RealtimeMantra/Patterns/#.W5Q3uJP7TBI">RT DP</a></li>
+    <li><a href="https://www.martinfowler.com/articles/enterprisePatterns.html">MF List</a></li>
+    <li><a href="http://pubs.opengroup.org/architecture/togaf8-doc/arch/chap28.html">TOGAF</a></li>
   </ol>
