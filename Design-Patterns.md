@@ -187,5 +187,5 @@
     </ol>
 - **Enterprise Design Patterns**
   <ol>
-    <li>[EEIP](https://www.enterpriseintegrationpatterns.com/)</li>
+    <li><a href="https://www.enterpriseintegrationpatterns.com/">EEIP</a></li>
   </ol>
